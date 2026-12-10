@@ -29,15 +29,9 @@ try:
     import nltk
     from nltk.corpus import stopwords
     from nltk.tokenize import word_tokenize
-    # Download required NLTK data
-    try:
-        nltk.data.find('tokenizers/punkt')
-    except LookupError:
-        nltk.download('punkt')
-    try:
-        nltk.data.find('corpora/stopwords')
-    except LookupError:
-        nltk.download('stopwords')
+    # Keep imports safe in serverless environments. NLTK data may not be
+    # installed there, and downloading it during a cold start can fail or time out.
+    # clean_text() already falls back to basic preprocessing when data is missing.
     NLTK_AVAILABLE = True
 except ImportError:
     NLTK_AVAILABLE = False
