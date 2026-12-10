@@ -1,0 +1,1 @@
+-r careersync/backend/requirements.txt
