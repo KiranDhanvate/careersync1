@@ -1,1 +1,24 @@
--r careersync/backend/requirements.txt
+# Flask API Framework
+flask==2.3.3
+flask-cors==4.0.0
+
+# Job Scraping
+jobspy==0.31.0
+
+# Resume Parsing
+PyPDF2==3.0.1
+pdfplumber==0.9.0
+python-docx==0.8.11
+
+# Machine Learning & NLP
+scikit-learn==1.3.2
+pandas==2.1.4
+numpy==1.24.3
+nltk==3.8.1
+
+# Text Processing
+fuzzywuzzy==0.18.0
+python-Levenshtein==0.21.1
+
+# Utilities
+werkzeug==2.3.7
